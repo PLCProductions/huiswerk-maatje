@@ -1,6 +1,8 @@
 # Privacyverklaring - Huiswerk Maatje
 
-Gemaakt door Milan J. Laatst bijgewerkt: december 2026.
+Gemaakt door PLC Productions en Shadow Realm. Laatst bijgewerkt: december 2026.
+
+*English version below.*
 
 ## Wat blijft op je computer?
 
@@ -29,3 +31,37 @@ Gebruik in de app "Alles weghalen", of verwijder de app. Dan is alles weg.
 ## Vragen?
 
 Neem contact op via de pagina van de app in de Microsoft Store.
+
+---
+
+# Privacy policy - Huiswerk Maatje (English)
+
+Made by PLC Productions and Shadow Realm. Last updated: December 2026.
+
+## What stays on your computer?
+
+Everything you do in the app stays on your own computer: your name, your age, the "about me" text, your homework, your chats with Chat buddy, your drawings, your report, your free uses and the parent settings. All the thinking and drawing happens on your own computer. We never see any of it.
+
+## When does the app use the internet?
+
+The first time, the app downloads its "head" (about 5 GB), and for drawings or videos the drawing files. These come from huggingface.co and github.com. Nothing about you is sent.
+
+When there is internet, the app sometimes looks something up to answer a question better. Only search words are sent (for example "William of Orange" or a town name for the weather), never your name or other details about you. Sources used: Wikipedia, Wiktionary, MET Norway (weather), NOS (news), dictionaryapi.dev, Frankfurter (exchange rates), Nager.Date (holidays) and Open Library (books). Like any website, these sites see your computer's internet address.
+
+Purchases go through the Microsoft Store. Microsoft handles the payment; we never see payment details.
+
+## No ads, no account, no tracking
+
+The app has no ads, you don't need an account, and we don't track what you do.
+
+## Children
+
+The app is made for children and adults (ages 4 to 50). Parents can create their own profile with a PIN. No data from children is collected or shared.
+
+## Remove everything
+
+Use "Remove everything" in the app, or uninstall the app. Then everything is gone.
+
+## Questions?
+
+Get in touch through the app's page in the Microsoft Store.
